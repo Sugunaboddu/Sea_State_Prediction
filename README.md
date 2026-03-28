@@ -25,3 +25,15 @@ This project predicts sea conditions (such as wave height and sea state) using M
 ---
 
 ## 📂 Project Structure
+
+```
+Sea_State_Prediction/
+│
+├── api/                 # Data fetching and API logic
+├── src/                 # Data pipeline & ML models
+├── static/              # CSS files
+├── templates/           # HTML files
+├── app.py               # Flask app entry point
+├── .gitignore           # Ignored files
+├── README.md            # Project documentation
+```
