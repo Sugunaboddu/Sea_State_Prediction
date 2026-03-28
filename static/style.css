@@ -1,0 +1,129 @@
+/* Page Background */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#eef2f7;
+    text-align:center;
+    margin:0;
+    padding:0;
+}
+
+
+/* Main Title */
+
+h1{
+    color:#003366;
+    margin-top:25px;
+    margin-bottom:20px;
+}
+
+
+/* Main Container */
+
+.container{
+    background:white;
+    width:500px;
+    margin:auto;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+/* Section Headings */
+
+h2{
+    margin-top:20px;
+    margin-bottom:10px;
+    color:#222;
+}
+
+
+/* Labels */
+
+label{
+    font-weight:bold;
+    display:block;
+    margin-top:12px;
+}
+
+
+/* Input Fields */
+
+input{
+    width:90%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+
+/* Button */
+
+button{
+    background:#0077cc;
+    color:white;
+    padding:12px 22px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+
+/* Result Box */
+
+.result{
+    margin-top:30px;
+    background:white;
+    width:500px;
+    margin-left:auto;
+    margin-right:auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+/* Map */
+
+#map{
+    height:400px;
+    width:90%;
+    margin:auto;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+
+/* Risk Colors */
+
+.low{
+    color:green;
+    font-weight:bold;
+}
+
+.medium{
+    color:orange;
+    font-weight:bold;
+}
+
+.high{
+    color:red;
+    font-weight:bold;
+}
+
+
+/* Result Text */
+
+.result p{
+    font-size:16px;
+    margin:10px 0;
+}
